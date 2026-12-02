@@ -5,7 +5,7 @@ This contains files for Project 2 and the Final Project of Math 300.
 No AI tools were used.
 
 # Author Contributions
-**Report Code:**
+**Project 2 Code:**
 
 Carter Mitchell: 55% (Lead)
 - Project 2 parts 1 through 3.
@@ -19,7 +19,7 @@ Sydney Spacek: 45%
 - Implemented figures and tables of data.
 - Supported the GitHub repository with batch updates.
 
-**Report Writing:**
+**Project 2 Report:**
 
 Carter Mitchell: 45%
 - Wrote the contributions, methods, references, and appendix sections.
@@ -30,7 +30,17 @@ Sydney Spacek: 55% (Lead)
 - Background and results sections.
 - Compiled the figures and tables of data.
 
-**Poster Creating**
+**Final Project Code:**
+
+Carter Mitchell: 50%
+- Started the initial final code template.
+- etc.
+
+Sydney Spacek: 50%
+- Something
+- etc.
+
+**Final Project Poster:**
 
 Carter Mitchell: 50%
 - Started the initial poster template based on the in-class Beamer poster activity.
