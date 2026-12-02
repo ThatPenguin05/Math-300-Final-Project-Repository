@@ -34,11 +34,10 @@ Sydney Spacek: 55% (Lead)
 
 Carter Mitchell: 50%
 - Started the initial final code template.
-- etc.
+- Final Project Part 3 and 4.
 
 Sydney Spacek: 50%
-- Something
-- etc.
+- Final Project Part 1 and 2.
 
 **Final Project Poster:**
 
