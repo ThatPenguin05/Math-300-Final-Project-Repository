@@ -78,13 +78,25 @@
 
       \begin{block}{Accuracy}
         \large
-        Compare and plot the accuracy of your results: for the constants, plot the error against the depth $N$; for the functions, plot the error against $x$ for a few depths $N$ (log scales).
+        We compared and plotted the accuracy of our results: for the constants, we plotted the relative error against different depths $N$; for the functions, we plotted the relative error against different depths $N$ for an $x$ value of 1.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.95\textwidth]{plotcon.png}
+            \caption{Relative Error of Constants}
+            \label{fig:myplot}
+        \end{figure} 
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.4\textwidth]{plotfun.png}
+            \caption{Relative Error of Functions}
+            \label{fig:myplot}
+        \end{figure} 
       \end{block}
 
       \vspace{1.5cm}
       \begin{block}{Discussion}
         \large
-        Discuss what you observed: how fast does each formula converge, how does the accuracy of the functions depend on $N$ and on $x$, and where does the continued fraction converge well and where not? What are the benefits and the shortcomings of computing onstants and functions with continued fractions?
+        Each formula converges at a relatively quick rate. The functions converge logarithmically as $N$ increases. This means that the continued fraction converges well when $N$ is large. However, because of the computation cost, continued fractions are only a benifit for theoretical and proof writing work. Continued fractions lack practical applications because of the extended run time, large memory usage, and lack of accuracy for uses with small $N$, especially when using functions or constants with $\pi$.
       \end{block}
 
     \end{column}
@@ -102,6 +114,21 @@
         \large
         Compare with a truncated Taylor series of the same function.
       \end{block}
+
+        \begin{block}{AI Disclosure}
+            \large
+            \begin{tabular}{ll}
+              No AI was used. \\
+            \end{tabular}
+        \end{block}
+         \begin{block}{Authors Contributions}
+            \large
+            \begin{tabular}{ll}
+              Sydney: \\
+              Carter: \\
+            \end{tabular}
+        \end{block}
+
 
       \begin{block}{Contact}
         \large
