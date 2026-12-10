@@ -35,16 +35,17 @@ Sydney Spacek: 55% (Lead)
 Carter Mitchell: 50%
 - Started the initial final code template.
 - Final Project Part 3 and 4.
+- Created plots of convergence and Taylor series.
 
 Sydney Spacek: 50%
 - Final Project Part 1 and 2.
+- Created plots of relative error for constants and functions.
 
 **Final Project Poster:**
 
 Carter Mitchell: 50%
 - Started the initial poster template based on the in-class Beamer poster activity.
-- etc.
+- Introduction, Key Equations, Convergence, Taylor Series, and References sections.
 
 Sydney Spacek: 50%
-- Something
-- etc.
+- Abstract, Accuracy, Discussion, and Contact sections.
