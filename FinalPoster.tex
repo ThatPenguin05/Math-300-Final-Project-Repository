@@ -52,44 +52,20 @@
 
       \begin{block}{Abstract}
         \large
-        Text
+        The purpose of this poster is to evaluate the accuracy and usefulness of continued fractions. To study this subject we used constants, functions, error values, and convergence.Our findings were that continued fractions are more accurate with a larger depth, $N$ value, however this makes them unfeasible for real world applications.
       \end{block}
 
       \vspace{1.5cm}
       \begin{block}{Introduction}
         \large
-        A continued fraction is of the form:
-        \begin{equation*}
-            b_0+\dfrac{a_1}{b_1+\dfrac{a_2}{b_2+\dfrac{a_3}{b_3+\dots}}}
-            \label{fraction}
-        \end{equation*}
-        
-        Continued fractions can be solved multiple ways. One way is through backward recurrence by calculating from the bottom up. Another way is through forward recurrence by calculating from the top down.
+        Short summary of what the problem is about
       \end{block}
 
       \vspace{1.5cm}
       \begin{block}{Key Equations}
         \large
-        Backward recurrence:
-        \begin{align*}
-            F_N = \dfrac{a_N}{b_N},
-        \end{align*}
-        for $F_0 = b_0+F_1$ with the recurrence relation
-        \begin{equation*}
-            F_i = \dfrac{a_{i}}{b_{i}+F_{i+1}} \text{ for } i\in\{1,...,N-1\}.
-        \end{equation*}
-        Forward recurrence:
-        \begin{align*}
-            A_{-1} &=1, \\
-            A_0 &=b_0, \\
-            B_{-1} &= 0, \\
-            B_0 &= 1,
-        \end{align*}
-        with the recurrence relations
-        \begin{align*}
-            A_i &= b_iA_{i-1}+a_iA_{i-2}, \\
-            B_i &= b_iB_{i-1}+a_iA_{i-2}.
-        \end{align*}
+        Equation 1 about backward recurrence
+        Equation 2 about forward recurrence
       \end{block}
 
     \end{column}
@@ -99,7 +75,7 @@
 
       \begin{block}{Accuracy}
         \large
-        We compared and plotted the accuracy of our results; for the constants, we plotted the relative error against different depths $N$; for the functions, we plotted the relative error against different depths $N$ with $x=1$.
+        We compared and plotted the accuracy of our results: for the constants, we plotted the relative error against different depths $N$; for the functions, we plotted the relative error against different depths $N$ for an $x$ value of 1.
         \begin{figure}[H]
             \centering
             \includegraphics[width=0.95\textwidth]{plotcon.png}
@@ -117,33 +93,39 @@
       \vspace{1.5cm}
       \begin{block}{Discussion}
         \large
-        Each formula converges at a relatively quick rate. The functions converge logarithmically as $N$ increases. This means that the continued fraction converges well when $N$ is large. However, because of the computation cost, continued fractions are only a benefit for theoretical and proof writing work. Continued fractions lack practical applications because of the extended run time, large memory usage, and lack of accuracy for uses with small $N$, especially when using functions or constants with $\pi$.
+        Each formula converges at a relatively quick rate. The functions converge logarithmically as $N$ increases. This means that the continued fraction converges well when $N$ is large. However, because of the computation cost, continued fractions are only a benifit for theoretical and proof writing work. Continued fractions lack practical applications because of the extended run time, large memory usage, and lack of accuracy for uses with small $N$, especially when using functions or constants with $\pi$.
       \end{block}
 
     \end{column}
 
     % COLUMN 3
     \begin{column}{0.265\linewidth}
+
       \begin{block}{Convergence}
         \large
-        Three formulas are compared in the following figure including $\frac{30}{\pi^2}$, $\frac{8}{\pi^2}$, $\frac{24}{\pi^2}$, followed by dividing the numerator to obtain continued fraction formulas for $\frac{1}{\pi^2}$. Results indicated the expression error went to $0$ and all three expressions converged to the true value of $\frac{1}{\pi^2}$.
-        \begin{figure}
-            \centering
-            \includegraphics[width=0.4\linewidth]{Assignments/Final Project/plotconverge.png}
-            \caption{Convergence of continued fraction formulas for $\frac{1}{\pi^2}$}
-        \end{figure}
+        Compare how fast different formulas for the same constant converge.
       \end{block}
 
       \vspace{1.5cm}
       \begin{block}{Taylor Series}
         \large
-        The exponential function $e^x$ has a truncated Taylor expansion given by $\sum_{k=0}^{N} \frac{x^k}{k!}$. This was compared against the continued fraction expression for $e^x$ for various x values, with the error plotted in the following figure. Results indicated low error overall, but larger error corresponding with larger magnitudes of $x$.
-        \begin{figure}
-            \centering
-            \includegraphics[width=0.4\linewidth]{Assignments/Final Project/plotseries.png}
-            \caption{Error between continued fraction and Taylor series up to depth $N=20$}
-        \end{figure}
+        Compare with a truncated Taylor series of the same function.
       \end{block}
+
+        \begin{block}{AI Disclosure}
+            \large
+            \begin{tabular}{ll}
+              No AI was used. \\
+            \end{tabular}
+        \end{block}
+         \begin{block}{Authors Contributions}
+            \large
+            \begin{tabular}{ll}
+              Sydney: Abstract, Accuracy, Discussion, Author Contributions, AI Disclosure, and Contact sections.\\
+              Carter: Started the initial poster template based on the in-class Beamer poster activity.Introduction, Key Equations, Convergence, Taylor Series, and References sections.\\
+            \end{tabular}
+        \end{block}
+
 
       \begin{block}{Contact}
         \large
